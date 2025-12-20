@@ -6,6 +6,9 @@
 </head>
 <body>
 	<p>
+		A tool for use in a Datacenter environment.
+	</p>
+	<p>
 		A Python-based utility designed to automate the 
 		verification of server health and network porting logs. 
 		This tool simulates the transition from manual 
