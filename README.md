@@ -5,7 +5,6 @@
 <meta charset="utf-8">
 </head>
 <body>
-	<h1>GDC-Audit-Pro</h1>
 	<p>
 		A Python-based utility designed to automate the 
 		verification of server health and network porting logs. 
