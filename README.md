@@ -20,7 +20,7 @@
 		<li>Inventory Parsing - Reads server/switch data from CSV/JSON.</li>
 		<li>Health Verification - Simulates "pinging" or status checks on hardware.</li>
 		<li>
-			Discrepency Reporting - Identifies where the "Live" state doesn't match 
+			Discrepancy Reporting - Identifies where the "Live" state doesn't match 
 			the "Database" state (crucial for restriping/porting audits).
 		</li>
 	</ul>
