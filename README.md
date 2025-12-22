@@ -26,7 +26,9 @@
 		The first version uses a regular for loop to finish an audit,
 		which would take hours to do in a real production environment.
 		Version 2 uses Pandas to process the audit, which is faster
-		and can scale to handle 10 servers or 10,000 servers.
+		and can scale to handle 10 servers or 10,000 servers.  Error
+		handling has also been implemented to prevent crashes if files
+		or values aren't found.
 	</p>
 </body>
 </html>
