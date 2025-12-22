@@ -6,11 +6,11 @@
 </head>
 <body>
 	<p>
-		A Python-based utility for use in a datacenter environment, 
-		designed to automate the verification of server health and 
-		network porting logs. This tool simulates the transition 
-		from manual "paper-and-clipboard" auditing to digital, 
-		script-based verification.
+		A Python-based utility designed to automate the 
+		verification of server health and network porting logs. 
+		This tool simulates the transition from manual 
+		"paper-and-clipboard" auditing to digital, script-based 
+		verification.
 	</p>
 	<h2>Key Features:</h2>
 	<ul>
@@ -21,5 +21,12 @@
 			the "Database" state (crucial for restriping/porting audits).
 		</li>
 	</ul>
+	<h1>GDC-Audit-Pro-v2</h1>
+	<p>
+		The first version uses a regular for loop to finish an audit,
+		which would take hours to do in a real production environment.
+		Version 2 uses Pandas to process the audit, which is faster
+		and can scale to handle 10 servers or 10,000 servers.
+	</p>
 </body>
 </html>
